@@ -89,7 +89,7 @@
   </div>
 </div>
 <script>
-const MANIFEST = {"v": 1, "kdf": "PBKDF2-SHA256", "iterations": 310000, "salt": "Wpsl5/TuAs3ghP0WuEiQUQ==", "cipher": "AES-256-GCM", "bundles": [{"slug": "udemy-sap-practice-exams", "title": "udemy-sap-practice-exams", "tests": 5, "questions": 375, "file": "udemy-sap-practice-exams.enc", "iv": "jtmCMPhreG+YRVaT", "ct_len": 2240503, "pt_len": 2240487, "img_file": "udemy-sap-practice-exams.img.enc", "img_iv": "pGSbgLDXQHVG50UZ", "img_count": 216, "img_len": 38007407}, {"slug": "udemy-sap-practice-exams-2", "title": "udemy-sap-practice-exams-2", "tests": 6, "questions": 210, "file": "udemy-sap-practice-exams-2.enc", "iv": "EWo7Ip1Y/J9EZZbY", "ct_len": 869361, "pt_len": 869345, "img_file": "udemy-sap-practice-exams-2.img.enc", "img_iv": "oSCMapXWtyyeglP5", "img_count": 48, "img_len": 2320783}, {"slug": "udemy-gcp-pca-exams", "title": "udemy-gcp-pca-exams", "tests": 6, "questions": 420, "file": "udemy-gcp-pca-exams.enc", "iv": "qqsiK+rWRgk/6kIw", "ct_len": 796279, "pt_len": 796263}]};
+const MANIFEST = {"v": 1, "kdf": "PBKDF2-SHA256", "iterations": 310000, "salt": "1E+RmGdtvfxu1bg5UWhstA==", "cipher": "AES-256-GCM", "bundles": [{"slug": "udemy-sap-practice-exams", "title": "udemy-sap-practice-exams", "tests": 5, "questions": 375, "file": "udemy-sap-practice-exams.enc", "iv": "/YugVvQGbR3uP3qj", "ct_len": 2240503, "pt_len": 2240487, "img_file": "udemy-sap-practice-exams.img.enc", "img_iv": "nZvdToFcF0vTF5Bk", "img_count": 216, "img_len": 38007407}, {"slug": "udemy-sap-practice-exams-2", "title": "udemy-sap-practice-exams-2", "tests": 6, "questions": 210, "file": "udemy-sap-practice-exams-2.enc", "iv": "pGKsG0OXKBEM7Ndg", "ct_len": 869361, "pt_len": 869345, "img_file": "udemy-sap-practice-exams-2.img.enc", "img_iv": "F/lx0mrvNJZ1uUpA", "img_count": 48, "img_len": 2320783}, {"slug": "udemy-gcp-pca-exams", "title": "udemy-gcp-pca-exams", "tests": 6, "questions": 420, "file": "udemy-gcp-pca-exams.enc", "iv": "Rg+vrZE8we26kklJ", "ct_len": 796279, "pt_len": 796263}]};
 const LETTERS = "ABCDEFGH";
 let BUNDLES = {};      // slug -> data array
 let CUR = null;
@@ -97,6 +97,7 @@ let curTest = 0, curQ = 0, revealedAll = false;
 const $ = id => document.getElementById(id);
 let KEY = null;
 const OBJ = {};        // img filename -> blob url
+const BASEURL = location.pathname.endsWith("/") ? location.pathname : location.pathname + "/";
 
 function unb64(s){ const bin = atob(s); const u8 = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u8[i]=bin.charCodeAt(i); return u8; }
 
@@ -109,7 +110,7 @@ async function deriveKey(pw, saltB64, iters){
 }
 
 async function decryptJson(meta, key){
-  const res = await fetch(meta.file, {cache:"no-store"});
+  const res = await fetch(BASEURL + meta.file, {cache:"no-store"});
   if(!res.ok) throw new Error("fetch "+meta.file+" "+res.status);
   const ct = await res.arrayBuffer();
   const pt = await crypto.subtle.decrypt({name:"AES-GCM", iv: unb64(meta.iv), additionalData: new TextEncoder().encode(meta.slug)}, key, ct);
@@ -118,7 +119,7 @@ async function decryptJson(meta, key){
 
 async function decryptImages(meta, key){
   if(!meta.img_file) return;
-  const res = await fetch(meta.img_file, {cache:"no-store"});
+  const res = await fetch(BASEURL + meta.img_file, {cache:"no-store"});
   if(!res.ok) throw new Error("fetch "+meta.img_file+" "+res.status);
   const ct = await res.arrayBuffer();
   const buf = await crypto.subtle.decrypt({name:"AES-GCM", iv: unb64(meta.img_iv), additionalData: new TextEncoder().encode(meta.slug + ".img")}, key, ct);
