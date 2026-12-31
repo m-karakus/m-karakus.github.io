@@ -145,5 +145,35 @@
    "yolcu": 557335,
    "sefer": 5589
   }
- }
+ },
+ "kapasite_duyarliligi": [
+  {
+   "kapasite": 85,
+   "asiri_yolcu": 139287,
+   "asiri_pay": 25.0,
+   "gerekli_sefer": 6817,
+   "sefer_fark_pct": 22.0
+  },
+  {
+   "kapasite": 100,
+   "asiri_yolcu": 95666,
+   "asiri_pay": 17.2,
+   "gerekli_sefer": 5839,
+   "sefer_fark_pct": 4.5
+  },
+  {
+   "kapasite": 150,
+   "asiri_yolcu": 21651,
+   "asiri_pay": 3.9,
+   "gerekli_sefer": 3988,
+   "sefer_fark_pct": -28.6
+  },
+  {
+   "kapasite": 200,
+   "asiri_yolcu": 4329,
+   "asiri_pay": 0.8,
+   "gerekli_sefer": 3053,
+   "sefer_fark_pct": -45.4
+  }
+ ]
 }

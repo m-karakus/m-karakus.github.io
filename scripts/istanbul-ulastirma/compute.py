@@ -6,7 +6,7 @@ Girdi: demand_wd.json (İBB Ocak 2024, hat×saat hafta içi ort. yolcu),
        results/solver_compare.json (4 çözücü karşılaştırması)
 Çıktı: static/img/istanbul-ulastirma/*.png + results/summary.json
 """
-import json, pathlib
+import json, math, pathlib
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -117,11 +117,50 @@ def main():
     fig.savefig(OUT / "cozucu-karsilastirma.svg", facecolor=BG)
     plt.close(fig)
 
+    # ---- kapasite duyarlılığı: araç başına yolcu varsayımı ----
+    cells = []
+    for ln in lines:
+        base = {int(h): int(n) for h, n in sched[ln]["is_gunu"].items()}
+        for h, pax in D[ln].items():
+            if base.get(h, 0) >= 1:
+                cells.append((pax, base[h]))
+    total_pax = sum(p for p, _ in cells)
+    total_trips = sum(t for _, t in cells)
+    caps = [85, 100, 150, 200]
+    sens = []
+    for cap in caps:
+        excess = sum(max(0.0, p - t * cap) for p, t in cells)
+        need = sum(math.ceil(p / cap) for p, t in cells)
+        sens.append({"kapasite": cap, "asiri_yolcu": round(excess),
+                     "asiri_pay": round(100 * excess / total_pax, 1),
+                     "gerekli_sefer": need,
+                     "sefer_fark_pct": round(100 * (need / total_trips - 1), 1)})
+        print("cap", cap, sens[-1])
+
+    fig, axes = plt.subplots(1, 2, figsize=(11.0, 4.0), dpi=150, facecolor=BG)
+    ax = axes[0]
+    bars = ax.bar([str(c["kapasite"]) for c in sens], [c["asiri_pay"] for c in sens],
+                  color=[RED, ORANGE, GREEN, BLUE], width=0.55)
+    ax.bar_label(bars, fmt="%.1f%%", color=FG, fontsize=9, padding=3)
+    ax.set_ylim(0, max(c["asiri_pay"] for c in sens) * 1.2)
+    style(ax, "Kapasite üstü yolcu payı (araç başına yolcu)", "Araç kapasitesi (yolcu)", "%")
+    ax = axes[1]
+    bars = ax.bar([str(c["kapasite"]) for c in sens], [c["sefer_fark_pct"] for c in sens],
+                  color=[RED, ORANGE, GREEN, BLUE], width=0.55)
+    ax.bar_label(bars, fmt="%+.1f%%", color=FG, fontsize=9, padding=3)
+    ax.axhline(0, color=FG, lw=0.8)
+    style(ax, "Doluluk ≤ 1,0 için gereken sefer değişimi", "Araç kapasitesi (yolcu)", "%")
+    fig.tight_layout()
+    fig.savefig(OUT / "kapasite-arac-tipi.png", facecolor=BG)
+    fig.savefig(OUT / "kapasite-arac-tipi.svg", facecolor=BG)
+    plt.close(fig)
+
     # ---- sayılar ----
     summary = {
         "hat": len(lines), "yolcu_gunluk": round(float(dem_h.sum())), "sefer_gunluk": int(trip_h.sum()),
         "saatlik": {f"{h:02d}": [round(float(dem_h[h])), int(trip_h[h])] for h in hrs},
         "cozucu": compare,
+        "kapasite_duyarliligi": sens,
     }
     (RES / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     print(json.dumps({k: summary[k] for k in ("hat", "yolcu_gunluk", "sefer_gunluk")}, ensure_ascii=False))
