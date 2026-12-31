@@ -1,0 +1,405 @@
+{
+  "rows": 3000000,
+  "days": 100,
+  "runs": 10,
+  "seed_date": "2024-02-20",
+  "all_equivalent": true,
+  "full": {
+    "wall_s": {
+      "median": 2.397,
+      "mean": 2.396,
+      "min": 2.142,
+      "max": 2.644
+    },
+    "cpu_s": {
+      "median": 1.935,
+      "mean": 1.909,
+      "min": 1.739,
+      "max": 2.034
+    },
+    "maxrss_mb": {
+      "median": 22.85,
+      "mean": 22.79,
+      "min": 22.6,
+      "max": 22.9
+    },
+    "wchar_mb": {
+      "median": 237.5,
+      "mean": 237.46,
+      "min": 218.6,
+      "max": 256.4
+    },
+    "rchar_mb": {
+      "median": 444.8,
+      "mean": 444.76,
+      "min": 425.9,
+      "max": 463.6
+    },
+    "rows_processed": {
+      "median": 1695000.0,
+      "mean": 1695000,
+      "min": 1560000,
+      "max": 1830000
+    }
+  },
+  "incr": {
+    "wall_s": {
+      "median": 0.235,
+      "mean": 0.245,
+      "min": 0.226,
+      "max": 0.287
+    },
+    "cpu_s": {
+      "median": 0.212,
+      "mean": 0.219,
+      "min": 0.204,
+      "max": 0.271
+    },
+    "maxrss_mb": {
+      "median": 23.05,
+      "mean": 23.04,
+      "min": 22.9,
+      "max": 23.1
+    },
+    "wchar_mb": {
+      "median": 7.35,
+      "mean": 7.29,
+      "min": 7.0,
+      "max": 7.5
+    },
+    "rchar_mb": {
+      "median": 115.15,
+      "mean": 112.57,
+      "min": 95.1,
+      "max": 117.9
+    },
+    "rows_processed": {
+      "median": 30000.0,
+      "mean": 30000,
+      "min": 30000,
+      "max": 30000
+    }
+  },
+  "raw": [
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-21",
+        "rows_processed": 1560000,
+        "wall_s": 2.142,
+        "cpu_s": 1.739,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 218.6,
+        "rchar_mb": 425.9,
+        "checksum": [
+          1560000,
+          4174743234.72
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-21",
+        "rows_processed": 30000,
+        "wall_s": 0.266,
+        "cpu_s": 0.204,
+        "maxrss_mb": 23.1,
+        "wchar_mb": 7.4,
+        "rchar_mb": 95.1,
+        "checksum": [
+          1560000,
+          4174743234.72
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-22",
+        "rows_processed": 1590000,
+        "wall_s": 2.234,
+        "cpu_s": 1.816,
+        "maxrss_mb": 22.8,
+        "wchar_mb": 222.7,
+        "rchar_mb": 430.1,
+        "checksum": [
+          1590000,
+          4254993452.3
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-22",
+        "rows_processed": 30000,
+        "wall_s": 0.226,
+        "cpu_s": 0.209,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 7.0,
+        "rchar_mb": 105.5,
+        "checksum": [
+          1590000,
+          4254993452.3
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-23",
+        "rows_processed": 1620000,
+        "wall_s": 2.237,
+        "cpu_s": 1.817,
+        "maxrss_mb": 22.6,
+        "wchar_mb": 226.9,
+        "rchar_mb": 434.3,
+        "checksum": [
+          1620000,
+          4335541618.43
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-23",
+        "rows_processed": 30000,
+        "wall_s": 0.229,
+        "cpu_s": 0.212,
+        "maxrss_mb": 23.1,
+        "wchar_mb": 7.5,
+        "rchar_mb": 112.3,
+        "checksum": [
+          1620000,
+          4335541618.43
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-24",
+        "rows_processed": 1650000,
+        "wall_s": 2.392,
+        "cpu_s": 1.972,
+        "maxrss_mb": 22.6,
+        "wchar_mb": 231.1,
+        "rchar_mb": 438.5,
+        "checksum": [
+          1650000,
+          4416331698.95
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-24",
+        "rows_processed": 30000,
+        "wall_s": 0.227,
+        "cpu_s": 0.21,
+        "maxrss_mb": 23.0,
+        "wchar_mb": 7.1,
+        "rchar_mb": 116.7,
+        "checksum": [
+          1650000,
+          4416331698.95
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-25",
+        "rows_processed": 1680000,
+        "wall_s": 2.644,
+        "cpu_s": 1.828,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 235.4,
+        "rchar_mb": 442.7,
+        "checksum": [
+          1680000,
+          4496701209.47
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-25",
+        "rows_processed": 30000,
+        "wall_s": 0.271,
+        "cpu_s": 0.211,
+        "maxrss_mb": 23.1,
+        "wchar_mb": 7.3,
+        "rchar_mb": 113.7,
+        "checksum": [
+          1680000,
+          4496701209.47
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-26",
+        "rows_processed": 1710000,
+        "wall_s": 2.403,
+        "cpu_s": 1.949,
+        "maxrss_mb": 22.8,
+        "wchar_mb": 239.6,
+        "rchar_mb": 446.9,
+        "checksum": [
+          1710000,
+          4577066593.73
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-26",
+        "rows_processed": 30000,
+        "wall_s": 0.23,
+        "cpu_s": 0.213,
+        "maxrss_mb": 23.0,
+        "wchar_mb": 7.4,
+        "rchar_mb": 114.5,
+        "checksum": [
+          1710000,
+          4577066593.73
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-27",
+        "rows_processed": 1740000,
+        "wall_s": 2.37,
+        "cpu_s": 1.922,
+        "maxrss_mb": 22.6,
+        "wchar_mb": 243.7,
+        "rchar_mb": 451.0,
+        "checksum": [
+          1740000,
+          4657474813.41
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-27",
+        "rows_processed": 30000,
+        "wall_s": 0.287,
+        "cpu_s": 0.271,
+        "maxrss_mb": 23.0,
+        "wchar_mb": 7.2,
+        "rchar_mb": 115.8,
+        "checksum": [
+          1740000,
+          4657474813.41
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-28",
+        "rows_processed": 1770000,
+        "wall_s": 2.559,
+        "cpu_s": 2.002,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 248.0,
+        "rchar_mb": 455.2,
+        "checksum": [
+          1770000,
+          4737236417.83
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-28",
+        "rows_processed": 30000,
+        "wall_s": 0.237,
+        "cpu_s": 0.22,
+        "maxrss_mb": 23.1,
+        "wchar_mb": 7.4,
+        "rchar_mb": 117.3,
+        "checksum": [
+          1770000,
+          4737236417.83
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-02-29",
+        "rows_processed": 1800000,
+        "wall_s": 2.499,
+        "cpu_s": 2.034,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 252.2,
+        "rchar_mb": 459.4,
+        "checksum": [
+          1800000,
+          4817557158.78
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-02-29",
+        "rows_processed": 30000,
+        "wall_s": 0.233,
+        "cpu_s": 0.216,
+        "maxrss_mb": 23.0,
+        "wchar_mb": 7.5,
+        "rchar_mb": 116.9,
+        "checksum": [
+          1800000,
+          4817557158.78
+        ],
+        "equivalent": true
+      }
+    ],
+    [
+      {
+        "mode": "full",
+        "day": "2024-03-01",
+        "rows_processed": 1830000,
+        "wall_s": 2.478,
+        "cpu_s": 2.012,
+        "maxrss_mb": 22.9,
+        "wchar_mb": 256.4,
+        "rchar_mb": 463.6,
+        "checksum": [
+          1830000,
+          4897789177.77
+        ],
+        "equivalent": true
+      },
+      {
+        "mode": "incr",
+        "day": "2024-03-01",
+        "rows_processed": 30000,
+        "wall_s": 0.243,
+        "cpu_s": 0.226,
+        "maxrss_mb": 23.1,
+        "wchar_mb": 7.1,
+        "rchar_mb": 117.9,
+        "checksum": [
+          1830000,
+          4897789177.77
+        ],
+        "equivalent": true
+      }
+    ]
+  ]
+}

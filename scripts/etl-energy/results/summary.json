@@ -1,0 +1,153 @@
+{
+  "main": {
+    "sqlite_3m_cpu_s": [
+      1.935,
+      0.212
+    ],
+    "sqlite_3m_wall_s": [
+      2.397,
+      0.235
+    ],
+    "sqlite_3m_wchar_mb": [
+      237.5,
+      7.35
+    ],
+    "sqlite_3m_rchar_mb": [
+      444.8,
+      115.15
+    ],
+    "sqlite_3m_rows": [
+      1695000.0,
+      30000.0
+    ],
+    "duck_3m_cpu_s": [
+      1.603,
+      0.334
+    ],
+    "duck_3m_wall_s": [
+      0.546,
+      0.212
+    ],
+    "duck_3m_wchar_mb": [
+      13.0,
+      4.1
+    ],
+    "duck_3m_rchar_mb": [
+      16.2,
+      4.25
+    ]
+  },
+  "scale": {
+    "300000": {
+      "full_cpu_s": 0.19,
+      "incr_cpu_s": 0.02,
+      "full_wchar_mb": 22.3,
+      "incr_wchar_mb": 0.5
+    },
+    "1000000": {
+      "full_cpu_s": 0.577,
+      "incr_cpu_s": 0.059,
+      "full_wchar_mb": 74.2,
+      "incr_wchar_mb": 1.6
+    },
+    "3000000": {
+      "full_cpu_s": 1.935,
+      "incr_cpu_s": 0.212,
+      "full_wchar_mb": 237.5,
+      "incr_wchar_mb": 7.35
+    },
+    "10000000": {
+      "full_cpu_s": 6.269,
+      "incr_cpu_s": 1.471,
+      "full_wchar_mb": 749.2,
+      "incr_wchar_mb": 189.1
+    }
+  },
+  "windows": {
+    "1": {
+      "full_cpu_s": 1.839,
+      "incr_cpu_s": 0.117
+    },
+    "7": {
+      "full_cpu_s": 1.835,
+      "incr_cpu_s": 0.407
+    },
+    "14": {
+      "full_cpu_s": 1.866,
+      "incr_cpu_s": 0.782
+    },
+    "30": {
+      "full_cpu_s": 1.933,
+      "incr_cpu_s": 1.468
+    }
+  },
+  "energy_per_run": [
+    {
+      "engine": "sqlite",
+      "mode": "Full-refresh",
+      "cpu_s": 1.935,
+      "wh_gcp": 0.00229,
+      "wh_aws": 0.00188,
+      "gco2_gcp_g": 0.001087
+    },
+    {
+      "engine": "sqlite",
+      "mode": "Incremental",
+      "cpu_s": 0.212,
+      "wh_gcp": 0.00025,
+      "wh_aws": 0.00021,
+      "gco2_gcp_g": 0.000119
+    },
+    {
+      "engine": "duck",
+      "mode": "Full-refresh",
+      "cpu_s": 1.603,
+      "wh_gcp": 0.0019,
+      "wh_aws": 0.00156,
+      "gco2_gcp_g": 0.000901
+    },
+    {
+      "engine": "duck",
+      "mode": "Incremental",
+      "cpu_s": 0.334,
+      "wh_gcp": 0.0004,
+      "wh_aws": 0.00032,
+      "gco2_gcp_g": 0.000188
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "1 tablo, saatlik, 3M satır",
+      "tables": 1,
+      "rows_per_table": 3000000,
+      "full_cpu_hours": 4.7,
+      "incr_cpu_hours": 0.5,
+      "full_kwh": 0.02,
+      "incr_kwh": 0.002,
+      "full_kgco2": 0.01,
+      "incr_kgco2": 0.001
+    },
+    {
+      "label": "1.000 tablo, saatlik, 3M satır",
+      "tables": 1000,
+      "rows_per_table": 3000000,
+      "full_cpu_hours": 4708.5,
+      "incr_cpu_hours": 515.9,
+      "full_kwh": 20.058,
+      "incr_kwh": 2.198,
+      "full_kgco2": 9.522,
+      "incr_kgco2": 1.043
+    },
+    {
+      "label": "10 tablo, saatlik, 1 milyar satır (lineer ekstrapolasyon)",
+      "tables": 10,
+      "rows_per_table": 1000000000,
+      "full_cpu_hours": 15695.0,
+      "incr_cpu_hours": 1719.6,
+      "full_kwh": 66.861,
+      "incr_kwh": 7.325,
+      "full_kgco2": 31.741,
+      "incr_kgco2": 3.478
+    }
+  ]
+}
