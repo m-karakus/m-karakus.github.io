@@ -22,3 +22,8 @@ vibe-coding:
   label: Vibe Coding
   permalink: /vibe-coding
   description: AI destekli geliştirme yaklaşımları ve araçları
+
+environment:
+  label: Environment
+  permalink: /environment
+  description: Çevre, doğa ve sürdürülebilirlik
