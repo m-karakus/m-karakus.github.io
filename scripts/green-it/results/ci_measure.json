@@ -1,0 +1,38 @@
+[
+  {
+    "wall_s": 43.02,
+    "cpu_s": 74.61,
+    "ok": true,
+    "mode": "cold"
+  },
+  {
+    "wall_s": 43.94,
+    "cpu_s": 75.8,
+    "ok": true,
+    "mode": "cold"
+  },
+  {
+    "wall_s": 44.73,
+    "cpu_s": 78.07,
+    "ok": true,
+    "mode": "cold"
+  },
+  {
+    "wall_s": 6.68,
+    "cpu_s": 10.46,
+    "ok": true,
+    "mode": "warm"
+  },
+  {
+    "wall_s": 5.99,
+    "cpu_s": 9.5,
+    "ok": true,
+    "mode": "warm"
+  },
+  {
+    "wall_s": 6.06,
+    "cpu_s": 9.59,
+    "ok": true,
+    "mode": "warm"
+  }
+]

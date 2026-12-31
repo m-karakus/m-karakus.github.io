@@ -610,7 +610,7 @@ Kısa karar matrisi:
 - Türlerin özellikleri: [Wikimedia Commons](https://commons.wikimedia.org/) ve İngilizce Wikipedia tür maddeleri; fotoğraf atıfları kartların altındadır.
 
 :::info 📌 Bu serinin diğer yazıları
+- **[Veri Boru Hattının Karbonu: Full-Refresh mi Incremental mı?](/blog/etl-karbon-ayak-izi)** — 3 milyon satırda ölçümlü karbon farkı
+- **[Yazılımcı için Yeşil IT: CI'ı Hangi Saatte Koşturmalı?](/blog/yesil-it-karbon-duyarli-ci)** — karbon-duyarlı zamanlama, ölçümlü kaldıraçlar
 - **Dijital karbon ayak izi** — e-posta, bulut, video ne kadar tutuyor? *(yakında)*
-- **Veri boru hattının emisyonu** — full-refresh vs incremental *(yakında)*
-- **Yeşil IT** — karbon-duyarlı CI *(yakında)*
 :::
