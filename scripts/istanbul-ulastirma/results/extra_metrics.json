@@ -1,0 +1,10 @@
+{
+ "overloaded_line_hours": 311,
+ "total_line_hours": 522,
+ "min_trips_for_capacity": 6817,
+ "baseline_trips": 5589,
+ "max_load": 3.7383529411764704,
+ "avg_load": 1.1977261298980242,
+ "extra_trips_for_capacity": 1228,
+ "extra_trips_pct": 22.0
+}

@@ -156,6 +156,7 @@ Yani doğru cümle şu: **karbon, incremental kararının gerekçesi değil, gö
 
 :::info 📌 Bu serinin diğer yazıları
 - **[Hangi Ağaç Hangi Şehre? 81 İl İçin Ağaçlandırma Rehberi](/blog/hangi-agac-hangi-sehir)** — 81 il tablosu + 25 tür kartı
+- **[İstanbul Toplu Taşımasını Optimize Etmek](/blog/istanbul-ulasim-optimizasyonu)** — 26 hat, 4 çözücü, %6,9 bekleme kazancı
 - **Dijital karbon ayak izi** — e-posta, bulut, video ne kadar tutuyor? *(yakında)*
 - **[Yazılımcı için Yeşil IT: CI'ı Hangi Saatte Koşturmalı?](/blog/yesil-it-karbon-duyarli-ci)** — karbon-duyarlı zamanlama ve kaldıraçların ölçümü
 :::

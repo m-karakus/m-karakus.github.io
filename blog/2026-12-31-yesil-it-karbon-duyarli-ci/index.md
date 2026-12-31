@@ -207,5 +207,6 @@ Bu yazının sayılarıyla örnek: soğuk build için `E = 0,0897 Wh = 0,0000897
 :::info 📌 Bu serinin diğer yazıları
 - **[Veri Boru Hattının Karbonu: Full-Refresh mi Incremental mı?](/blog/etl-karbon-ayak-izi)** — 3 milyon satırda 9× CPU, 32× yazma farkı, ölçümlü
 - **[Hangi Ağaç Hangi Şehre?](/blog/hangi-agac-hangi-sehir)** — 81 il tablosu + 25 tür kartı
+- **[İstanbul Toplu Taşımasını Optimize Etmek](/blog/istanbul-ulasim-optimizasyonu)** — İBB açık verisiyle sefer planı, CP-SAT / SciPy / greedy karşılaştırması
 - **Dijital karbon ayak izi** — e-posta, bulut, video ne kadar tutuyor? *(yakında)*
 :::

@@ -1,0 +1,46 @@
+{
+ "cp-sat": {
+  "status": "OPTIMAL",
+  "s": 3.13,
+  "wait": 1484299,
+  "excess": 83717,
+  "score": 9855979,
+  "bekleme_kazanc_yuzde": 6.9
+ },
+ "scipy-milp-higs": {
+  "status": 0,
+  "s": 0.34,
+  "wait": 1484299,
+  "excess": 83717,
+  "score": 9855979,
+  "bekleme_kazanc_yuzde": 6.9
+ },
+ "greedy": {
+  "s": 0.045,
+  "wait": 1484299,
+  "excess": 83717,
+  "score": 9855979,
+  "bekleme_kazanc_yuzde": 6.9
+ },
+ "scipy-slsqp": {
+  "s": 151.84,
+  "wait": 1465201,
+  "excess": 86544,
+  "score": 10119611,
+  "converged": false,
+  "bekleme_kazanc_yuzde": 8.1
+ },
+ "baseline": {
+  "wait": 1594293,
+  "excess": 139287,
+  "score": 15522973,
+  "trips": 5589,
+  "bekleme_kazanc_yuzde": 0.0
+ },
+ "kapsam": {
+  "hat": 26,
+  "hat_saat": 522,
+  "yolcu": 557335,
+  "sefer": 5589
+ }
+}

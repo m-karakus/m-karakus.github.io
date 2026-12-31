@@ -612,5 +612,6 @@ Kısa karar matrisi:
 :::info 📌 Bu serinin diğer yazıları
 - **[Veri Boru Hattının Karbonu: Full-Refresh mi Incremental mı?](/blog/etl-karbon-ayak-izi)** — 3 milyon satırda ölçümlü karbon farkı
 - **[Yazılımcı için Yeşil IT: CI'ı Hangi Saatte Koşturmalı?](/blog/yesil-it-karbon-duyarli-ci)** — karbon-duyarlı zamanlama, ölçümlü kaldıraçlar
+- **[İstanbul Toplu Taşımasını Optimize Etmek](/blog/istanbul-ulasim-optimizasyonu)** — İBB açık verisiyle sefer planı, %6,9 bekleme kazancı
 - **Dijital karbon ayak izi** — e-posta, bulut, video ne kadar tutuyor? *(yakında)*
 :::
